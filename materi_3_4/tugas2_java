@@ -1,0 +1,11 @@
+public class tipedata {
+    
+    public static void main (String{} args) {
+        byte beratBadan = 70;
+        short tinggiBadan = 170;
+        short uangDiDompet = 20000;
+        int uangDiRekening = 0;
+        long nilaiInvestasi = 30000000L;
+        float jarakRumahKeSekolah = 5.5F;
+    }
+}
